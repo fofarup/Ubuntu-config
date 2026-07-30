@@ -1,5 +1,9 @@
 # Ubuntu 安装 VS Code、Codex 并上传项目到 GitHub
 
+## 机器人开发环境文档
+
+- [Ubuntu 22.04 配置 ROS 2 Humble 与智元 X2 AimDK](docs/x2-ubuntu-ros2-aimdk.md)
+
 这份教程介绍如何在 Ubuntu 上安装 Git、Visual Studio Code 和 OpenAI 官方 Codex 扩展，使用自己的 ChatGPT 账号登录 Codex，再使用自己的 GitHub 账号发布项目。
 
 > Codex 登录与 GitHub 登录是两个独立的账号流程：Codex 使用 ChatGPT 账号，代码托管使用 GitHub 账号。
